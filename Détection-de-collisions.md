@@ -22,3 +22,8 @@ Pour les escaliers (une marche) et une échelle
 * On regarde il traverse de où à où et si ça passe pour un mur tagué spécialement comme un échelle
 * Si le joueur pousse contre un échelle et regarde en sa direction, sa position Z augmente
 * Si le prochain polygone sur lequel le joueur peut marcher est égale ou inférieur à la hauteur d'une marche, il peut donc monter dessus même si la normale de la marche est trop horizontale ou complètement horizontale
+
+Ressources:
+
+* [3d collisions? How old hardware was dealing with them?](https://www.reddit.com/r/gamedev/comments/228bn4/3d_collisions_how_old_hardware_was_dealing_with/)
+* [How did really old games handle character-physics interaction with the world?](https://www.reddit.com/r/gamedev/comments/2hjucb/how_did_really_old_games_handle_characterphysics/)
