@@ -4,7 +4,7 @@ Deuxièmement, le joueur peut bouger d'un polygone à l'autre tant que les deux 
 
 Pour créer les structure de données:
 
-* Itérer sur tous les polygones
+* Itérer sur tous les polygones (qui deviennent des nodes)
 * Trouves les polygones qui ont au moins un point en commun
 * Sur cette liste limitée: Fixer les "edges" ensemble
 
